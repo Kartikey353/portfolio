@@ -1,14 +1,11 @@
 ---
 date: '2024-04-22'
-title: 'Founding Software Developer'
-company: 'House of web3'
-location: 'Bangalore'
-range: 'Aug 2023 - June 2024'
+title: 'Software Engineer (Core Team Member)'
+company: 'House of Web3'
+location: 'India'
+range: 'August 2023 – June 2024'
 url: 'https://apnavaidya.ai/en'
 ---
-
-- I played a key role in developing the Airdrops feature aimed at the Web3 community. This feature is designed to drive growth and engagement by utilizing a work-to-earn mechanism. By participating in community-driven activities, users can earn rewards, enhancing their engagement and loyalty.
-
-- To enhance the interoperability and scalability of our application, I have designed and implemented a RESTful API. This API serves as the communication backbone between various components of the application, ensuring seamless data exchange and integration
-- In pursuit of operational excellence and agility, I have deployed backend applications by containerizing them using AWS ECS (Elastic Container Service) and AWS Lambda. This approach leverages a robust CI/CD pipeline that automates the deployment process, enhances scalability, and reduces downtime.
-<!-- - Provide leadership within engineering department through close collaboration, knowledge shares, and mentorship -->
+- Built scalable backend and frontend systems powering House of Web3 platforms: Pulse (Web3 News), Qurious (Web3 Learn), Sprouts (Web3 investment suggestions), and Ampli5 (AI-powered crypto marketing), using Node.js, Python, PostgreSQL, React.js, and Next.js.
+- Implemented AWS services and an event-based architecture to boost scalability, improving performance by 40% and reducing downtime by 25%.
+- Developed secure RESTful APIs for features like course tracking, airdrop, and KOL analytics, ensuring seamless frontend integration with Next.js.

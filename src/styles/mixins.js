@@ -87,48 +87,80 @@ const mixins = {
   button,
 
   smallButton: css`
-    color: var(--green);
-    background-color: transparent;
-    border: 1px solid var(--green);
+    color: var(--pure-white);
+    background-color: var(--dark-navy);
+    border: 1px solid var(--dark-navy);
     border-radius: var(--border-radius);
     padding: 0.75rem 1rem;
     font-size: var(--fz-xs);
     font-family: var(--font-mono);
     line-height: 1;
     text-decoration: none;
-    transition: var(--transition);
+    transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1),
+      box-shadow 150ms cubic-bezier(0.23, 1, 0.32, 1), background-color 150ms ease;
 
-    &:hover,
-    &:focus-visible {
-      outline: none;
-      box-shadow: 3px 3px 0 0 var(--green);
-      transform: translate(-4px, -4px);
+    @media (hover: hover) and (pointer: fine) {
+      &:hover,
+      &:focus-visible {
+        outline: none;
+        background-color: var(--green);
+        border-color: var(--green);
+        box-shadow: 3px 3px 0 0 var(--green-tint);
+        transform: translate(-4px, -4px);
+      }
+    }
+    &:active {
+      transform: scale(0.97);
+      transition: transform 100ms cubic-bezier(0.23, 1, 0.32, 1);
     }
     &:after {
       display: none !important;
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: background-color 150ms ease;
+      &:active {
+        transform: none;
+      }
+    }
   `,
 
   bigButton: css`
-    color: var(--green);
-    background-color: transparent;
-    border: 1px solid var(--green);
+    color: var(--pure-white);
+    background-color: var(--dark-navy);
+    border: 1px solid var(--dark-navy);
     border-radius: var(--border-radius);
     padding: 1.25rem 1.75rem;
     font-size: var(--fz-sm);
     font-family: var(--font-mono);
     line-height: 1;
     text-decoration: none;
-    transition: var(--transition);
+    transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1),
+      box-shadow 150ms cubic-bezier(0.23, 1, 0.32, 1), background-color 150ms ease;
 
-    &:hover,
-    &:focus-visible {
-      outline: none;
-      box-shadow: 4px 4px 0 0 var(--green);
-      transform: translate(-5px, -5px);
+    @media (hover: hover) and (pointer: fine) {
+      &:hover,
+      &:focus-visible {
+        outline: none;
+        background-color: var(--green);
+        border-color: var(--green);
+        box-shadow: 4px 4px 0 0 var(--green-tint);
+        transform: translate(-5px, -5px);
+      }
+    }
+    &:active {
+      transform: scale(0.97);
+      transition: transform 100ms cubic-bezier(0.23, 1, 0.32, 1);
     }
     &:after {
       display: none !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: background-color 150ms ease;
+      &:active {
+        transform: none;
+      }
     }
   `,
 

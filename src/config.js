@@ -30,19 +30,15 @@ module.exports = {
       url: '/#jobs',
     },
     {
-      name: 'Work',
-      url: '/#projects',
-    },
-    {
       name: 'Contact',
       url: '/#contact',
     },
   ],
 
   colors: {
-    green: '#64ffda',
-    navy: '#0a192f',
-    darkNavy: '#020c1b',
+    green: '#7c3aed',
+    navy: '#ffffff',
+    darkNavy: '#1b1130',
   },
 
   srConfig: (delay = 200, viewFactor = 0.25) => ({

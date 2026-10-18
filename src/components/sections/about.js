@@ -126,20 +126,22 @@ const About = () => {
   }, []);
 
   const skills = [
-    'Express.js',
-    'Node.js',
+    'Java',
+    'Python',
     'JavaScript (ES6+)',
     'TypeScript',
-    'Elastic Search',
-    'Amazon Web Services',  
-    'Solidity', 
-    'Python',
-    'Java',
+    'Node.js',
+    'FastAPI',
     'Spring Boot',
-    'PostgreSQL', 
-    'MongoDb', 
+    'Express.js',
+    'React.js',
+    'Next.js',
+    'PostgreSQL',
+    'MongoDB',
+    'Redis',
+    'Elasticsearch',
     'AWS',
-    'Ether.js',
+    'Docker',
   ];
 
   return (
@@ -151,14 +153,13 @@ const About = () => {
           <div>
             <p>
               Hello! I'm Kartikey, a software engineer based in Bangalore, India.
-              <br /> I Like Developing things that can be used by Multiple Users. My Goal is to
-              build the proudcts which can be used by multiple users and can add value to their
-              life.
+              <br /> I enjoy building things that can be used by many people. My goal is to
+              build products that scale to multiple users and add real value to their lives.
             </p>
 
             <p>
-              I have Completed my graduation in engineering with Computer Science and engineering degree.
-              I currently work as a Software Development Engineer at{' '}
+              I hold a degree in Computer Science and Engineering. I currently work as a
+              Software Development Engineer at{' '}
               <a href="https://www.amazon.com/">Amazon</a>, contributing to backend services.
               Previously, I was part of the engineering team at{' '}
               <a href="https://apnavaidya.ai/en/">Apna Vaidya</a>, a healthcare tech startup, where I

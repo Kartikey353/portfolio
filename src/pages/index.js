@@ -11,7 +11,7 @@ const profiles = [
   {
     name: 'Codeforces',
     title: 'Specialist',
-    rating: 1451, 
+    rating: 1546,
     color: '#00A3E0',
     link: 'https://codeforces.com/profile/kartikey_20cs',
     icon: 'https://sta.codeforces.com/s/23429/images/codeforces-logo-with-telegram.png', // Codeforces icon
@@ -105,9 +105,9 @@ const IndexPage = ({ location }) => (
         ))}
       </div>
     </>
-      <Featured />
-      <Projects /> 
-      <Freelance/>
+      {/* <Featured /> */}
+      <Projects />
+      {/* <Freelance/> */}
       <Contact />
     </StyledMainContainer>
   </Layout>
