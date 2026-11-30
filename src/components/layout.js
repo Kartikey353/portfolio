@@ -48,7 +48,7 @@ const Layout = ({ children, location }) => {
 
   return (
     <>
-      <Head />
+      <Head title={isHome ? 'Kartikey Bhardwaj | Software Development Engineer (Backend, AI & Forward Deployed)' : undefined} />
 
       <div id="root">
         <ThemeProvider theme={theme}>
@@ -59,7 +59,27 @@ const Layout = ({ children, location }) => {
           </a>
 
           {isLoading && isHome ? (
-            <Loader finishLoading={() => setIsLoading(false)} />
+            <>
+              <Loader finishLoading={() => setIsLoading(false)} />
+              {/* Crawlable summary: the loader hides page content from non-JS crawlers (AI bots) */}
+              <div
+                style={{
+                  position: 'absolute',
+                  width: 1,
+                  height: 1,
+                  overflow: 'hidden',
+                  clip: 'rect(0 0 0 0)',
+                  whiteSpace: 'nowrap',
+                }}>
+                <h1>Kartikey Bhardwaj – Software Development Engineer (SDE-1)</h1>
+                <p>
+                  Kartikey Bhardwaj is a backend-focused Software Development Engineer at Amazon with
+                  3+ years of experience building scalable systems and customer-facing AI/LLM
+                  solutions with Python, FastAPI, Java, Spring Boot, Node.js and AWS. Based in
+                  Bangalore, India, and open to SDE-2 and Forward Deployed Engineer roles.
+                </p>
+              </div>
+            </>
           ) : (
             <StyledContent>
               <Nav isHome={isHome} />

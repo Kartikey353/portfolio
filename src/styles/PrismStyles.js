@@ -59,7 +59,14 @@ const PrismStyles = css`
     overflow: initial;
     float: left; /* 1 */
     min-width: 100%; /* 2 */
-    padding-top: 2em;
+  }
+
+  /* Plain text inside code blocks must stay readable on the dark background */
+  .gatsby-highlight pre code,
+  .gatsby-highlight code[class*='language-'] {
+    color: ${prismColors.grey};
+    background: transparent;
+    padding: 0;
   }
 
   /* File names */
@@ -93,6 +100,7 @@ const PrismStyles = css`
 
   /* Language badges */
   .gatsby-highlight pre[class*='language-']::before {
+    display: none; /* hide the language badge (BASH, JS...) */
     background: var(--lightest-navy);
     color: var(--white);
     font-size: var(--fz-xxs);

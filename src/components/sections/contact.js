@@ -60,7 +60,7 @@ const Contact = () => {
       <h2 className="title">Get In Touch</h2>
 
       <p>
-        I'm currently seeking opportunities as a Full Stack Developer and AI Engineer.
+        I'm currently seeking opportunities as a Forward Deployed Engineer and SDE-2 (Software Development Engineer II).
         Whether you have a question or just want to say hi, I'll do my best to get back to you!
       </p>
 

@@ -267,7 +267,7 @@ const Menu = () => {
             )}
 
             <a
-              href="https://drive.google.com/file/d/1qYlpjP6C4YeZ0MBs8iFqUwXkPuuoGmrW/view"
+              href="https://drive.google.com/file/d/1UyWbHKoQ1aDAa4Y2EoUJXvsStPKW70dy/view?usp=sharing"
               className="resume-link">
               Resume
             </a>

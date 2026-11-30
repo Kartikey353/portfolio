@@ -30,6 +30,10 @@ module.exports = {
       url: '/#jobs',
     },
     {
+      name: 'Blog',
+      url: '/blog',
+    },
+    {
       name: 'Contact',
       url: '/#contact',
     },

@@ -128,20 +128,40 @@ const About = () => {
   const skills = [
     'Java',
     'Python',
-    'JavaScript (ES6+)',
-    'TypeScript',
-    'Node.js',
+    'JavaScript',
+    'C++',
+    'SQL',
     'FastAPI',
     'Spring Boot',
-    'Express.js',
+    'Node.js',
+    'NestJS',
     'React.js',
     'Next.js',
-    'PostgreSQL',
+    'REST APIs',
+    'GraphQL',
+    'gRPC',
     'MongoDB',
+    'PostgreSQL',
     'Redis',
     'Elasticsearch',
     'AWS',
+    'GCP',
     'Docker',
+    'Jenkins',
+    'Git',
+    'CI/CD',
+    'CloudFormation',
+    'Microservices',
+    'Event-Driven Architecture',
+    'Kafka',
+    'RabbitMQ',
+    'Multithreading',
+    'LangChain',
+    'Strands Agents',
+    'Agentic Workflows',
+    'RAG',
+    'Prompt Engineering',
+    'Vector Databases (pgvector)',
   ];
 
   return (
@@ -152,18 +172,20 @@ const About = () => {
         <StyledText>
           <div>
             <p>
-              Hello! I'm Kartikey, a software engineer based in Bangalore, India.
-              <br /> I enjoy building things that can be used by many people. My goal is to
-              build products that scale to multiple users and add real value to their lives.
+              Hello! I'm Kartikey, a backend-focused Full Stack Developer based in Bangalore,
+              India, with 3+ years of experience building scalable, reliable systems for millions
+              of users.
             </p>
 
             <p>
-              I hold a degree in Computer Science and Engineering. I currently work as a
-              Software Development Engineer at{' '}
-              <a href="https://www.amazon.com/">Amazon</a>, contributing to backend services.
-              Previously, I was part of the engineering team at{' '}
-              <a href="https://apnavaidya.ai/en/">Apna Vaidya</a>, a healthcare tech startup, where I
-              worked as a Backend Developer building systems from scratch.
+              I currently work as a Software Development Engineer at{' '}
+              <a href="https://www.amazon.com/">Amazon</a>, migrating backend services to native
+              AWS infrastructure. Previously, I built microservices at{' '}
+              <a href="https://apnavaidya.ai/en/">Apna Vaidya</a>, a healthcare tech startup, and
+              core platforms at House of Web3. I design RESTful APIs and microservice and
+              event-driven architectures using Python, FastAPI, Java, Spring Boot, and Node.js,
+              deployed on AWS, GCP, Docker, and CI/CD, and I also build AI/LLM applications with
+              RAG, agentic workflows, and pgvector.
             </p>
 
             <p>Here are a few technologies I’ve been working with recently:</p>

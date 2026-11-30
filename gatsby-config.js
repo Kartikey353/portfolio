@@ -4,7 +4,7 @@ module.exports = {
   siteMetadata: {
     title: 'Kartikey Bhardwaj',
     description:
-      'Kartikey Bhardwaj is a full-stack software developer skilled in Node.js, Python, blockchain, and cloud technologies, building scalable backend systems and modern web experiences.',
+      'Kartikey Bhardwaj is a Software Development Engineer (SDE-1) with 3+ years of experience building scalable backend systems and customer-facing AI/LLM solutions with Python, FastAPI, Java, Spring Boot, Node.js, and AWS.',
     siteUrl: 'https://kartikey353.in',
     image: '/me.png', // Update with actual image path if available
     twitterUsername: '@Kartikebhardwaj', 
@@ -12,21 +12,25 @@ module.exports = {
       linkedin: 'kartikey-b-7b946218a',
       codeforces: 'Kartikey_20cs',
       leetcode: 'kartikey_20bhardwaj', 
-      codechef: 'kartikey_20cs', 
       github:'Kartikey353'
     },
     keywords: [
       'Kartikey',
       'Kartikey Bhardwaj',
-      'Software Developer',
-      'Backend Developer',
+      'Software Development Engineer II',
+      'SDE-2',
+      'SDE 2',
+      'Forward Deployed Engineer',
+      'FDE',
+      'Solutions Engineer',
+      'Software Engineer',
+      'Backend Engineer',
       'Full Stack Developer',
-      'Node.js Developer',
       'Python Developer',
-      'Blockchain Developer',
-      'MERN Stack',
+      'Node.js Developer',
+      'Java Spring Boot Developer',
       'AWS Developer',
-      'Gatsby Portfolio'
+      'AI/LLM Applications Engineer'
     ],
   },
   plugins: [
@@ -36,7 +40,14 @@ module.exports = {
     `gatsby-plugin-sharp`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sitemap`,
-    `gatsby-plugin-robots-txt`,
+    {
+      resolve: `gatsby-plugin-robots-txt`,
+      options: {
+        host: 'https://kartikey353.in',
+        sitemap: 'https://kartikey353.in/sitemap/sitemap-index.xml',
+        policy: [{ userAgent: '*', allow: '/' }],
+      },
+    },
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
@@ -69,13 +80,6 @@ module.exports = {
       options: {
         name: `posts`,
         path: `${__dirname}/content/posts`,
-      },
-    },
-    {
-      resolve: `gatsby-source-filesystem`,
-      options: {
-        name: `projects`,
-        path: `${__dirname}/content/projects`,
       },
     },
     {

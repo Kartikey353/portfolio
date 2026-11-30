@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import styled from 'styled-components';
-import { Layout, Hero, About, Jobs, Featured, Freelance, Projects, Contact } from '@components';
+import { Layout, Hero, About, Jobs, Contact } from '@components';
 
 const StyledMainContainer = styled.main`
   counter-reset: section;
@@ -23,14 +23,6 @@ const profiles = [
     color: '#FF6A00',
     link: 'https://leetcode.com/u/kartikey_20bhardwaj/',
     icon: 'https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png',
-  },
-  {
-    name: 'CodeChef',
-    title: '* * *',
-    rating: 1669, 
-    color: '#5B8DFE',
-    link: 'https://www.codechef.com/users/kartikey_20cs',
-    icon: 'https://s3.amazonaws.com/codechef_shared/sites/all/themes/abessive/cc-logo.png',
   },
 ];
 
@@ -105,9 +97,6 @@ const IndexPage = ({ location }) => (
         ))}
       </div>
     </>
-      {/* <Featured /> */}
-      <Projects />
-      {/* <Freelance/> */}
       <Contact />
     </StyledMainContainer>
   </Layout>
