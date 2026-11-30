@@ -4,7 +4,7 @@ module.exports = {
   siteMetadata: {
     title: 'Kartikey Bhardwaj',
     description:
-      'Kartikey Bhardwaj is a Software Development Engineer (SDE-1) with 3+ years of experience building scalable backend systems and customer-facing AI/LLM solutions with Python, FastAPI, Java, Spring Boot, Node.js, and AWS.',
+      'Kartikey Bhardwaj is a Software Development Engineer (SDE-1) at Amazon with 3+ years building scalable backend and AI/LLM systems in Python, Java and AWS.',
     siteUrl: 'https://www.kartikey353.in',
     image: '/me.png', // Update with actual image path if available
     twitterUsername: '@Kartikebhardwaj', 
@@ -39,7 +39,13 @@ module.exports = {
     `gatsby-plugin-image`,
     `gatsby-plugin-sharp`,
     `gatsby-transformer-sharp`,
-    `gatsby-plugin-sitemap`,
+    {
+      resolve: `gatsby-plugin-sitemap`,
+      options: {
+        // tag pages are thin duplicates of post lists, keep them out of the sitemap
+        excludes: ['/blog/tags', '/blog/tags/**', '/404', '/404.html'],
+      },
+    },
     {
       resolve: `gatsby-plugin-robots-txt`,
       options: {

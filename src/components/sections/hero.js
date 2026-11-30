@@ -17,7 +17,7 @@ const StyledHeroSection = styled.section`
     padding-top: var(--nav-height);
   }
 
-  h1 {
+  .hero-greeting {
     margin: 0 0 30px 4px;
     color: var(--green);
     font-family: var(--font-mono);
@@ -59,8 +59,8 @@ const Hero = () => {
     return () => clearTimeout(timeout);
   }, []);
 
-  const one = <h1>Hi, my name is</h1>;
-  const two = <h2 className="big-heading">Kartikey Bhardwaj.</h2>;
+  const one = <p className="hero-greeting">Hi, my name is</p>;
+  const two = <h1 className="big-heading">Kartikey Bhardwaj.</h1>;
   const three = <h3 className="big-heading">I Design Solutions with Scalability in Mind.</h3>;
   const four = (
     <>
