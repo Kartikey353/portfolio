@@ -5,7 +5,7 @@ module.exports = {
     title: 'Kartikey Bhardwaj',
     description:
       'Kartikey Bhardwaj is a Software Development Engineer (SDE-1) with 3+ years of experience building scalable backend systems and customer-facing AI/LLM solutions with Python, FastAPI, Java, Spring Boot, Node.js, and AWS.',
-    siteUrl: 'https://kartikey353.in',
+    siteUrl: 'https://www.kartikey353.in',
     image: '/me.png', // Update with actual image path if available
     twitterUsername: '@Kartikebhardwaj', 
     social: {
@@ -43,8 +43,8 @@ module.exports = {
     {
       resolve: `gatsby-plugin-robots-txt`,
       options: {
-        host: 'https://kartikey353.in',
-        sitemap: 'https://kartikey353.in/sitemap/sitemap-index.xml',
+        host: 'https://www.kartikey353.in',
+        sitemap: 'https://www.kartikey353.in/sitemap/sitemap-index.xml',
         policy: [{ userAgent: '*', allow: '/' }],
       },
     },
