@@ -147,10 +147,15 @@ const StyledPostContent = styled.div`
 
 const PostTemplate = ({ data, location }) => {
   const { frontmatter, html } = data.markdownRemark;
-  const { title, date, tags } = frontmatter;
+  const { title, description, date, tags } = frontmatter;
 
   return (
-    <Layout location={location}>
+    <Layout
+      location={location}
+      title={title}
+      description={description}
+      article
+      datePublished={new Date(date).toISOString()}>
       <Helmet title={title} />
 
       <StyledPostContainer>

@@ -67,10 +67,7 @@ const Hero = () => {
       <p>
         I’m a software engineer specializing in building and occasionally designing exceptional
         digital experiences. Currently, I’m focused on Internal Products, human-centered products at{' '}
-        <a href="https://amazon.com" target="_blank" rel="noreferrer">
-          Amazon
-        </a>
-        .
+        Amazon.
       </p>
     </>
   );

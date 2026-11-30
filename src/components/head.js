@@ -6,7 +6,7 @@ import { useStaticQuery, graphql } from 'gatsby';
 
 // https://www.gatsbyjs.com/docs/add-seo-component/
 
-const Head = ({ title, description, image }) => {
+const Head = ({ title, description, image, article, datePublished }) => {
   const { pathname } = useLocation();
 
   const { site } = useStaticQuery(
@@ -26,14 +26,8 @@ const Head = ({ title, description, image }) => {
     `,
   );
 
-  const {
-    defaultTitle,
-    defaultDescription,
-    siteUrl,
-    defaultImage,
-    twitterUsername,
-    keywords,
-  } = site.siteMetadata;
+  const { defaultTitle, defaultDescription, siteUrl, defaultImage, twitterUsername, keywords } =
+    site.siteMetadata;
 
   const seo = {
     title: title || defaultTitle,
@@ -43,7 +37,10 @@ const Head = ({ title, description, image }) => {
   };
 
   return (
-    <Helmet title={title} defaultTitle={seo.title} titleTemplate={`%s | ${defaultTitle}`}>
+    <Helmet
+      title={title}
+      defaultTitle={seo.title}
+      titleTemplate={pathname === '/' ? '%s' : `%s | ${defaultTitle}`}>
       <html lang="en" />
 
       <meta name="description" content={seo.description} />
@@ -57,13 +54,28 @@ const Head = ({ title, description, image }) => {
       <meta property="og:description" content={seo.description} />
       <meta property="og:image" content={seo.image} />
       <meta property="og:url" content={seo.url} />
-      <meta property="og:type" content="website" />
+      <meta property="og:type" content={article ? 'article' : 'website'} />
 
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:creator" content={twitterUsername} />
       <meta name="twitter:title" content={seo.title} />
       <meta name="twitter:description" content={seo.description} />
       <meta name="twitter:image" content={seo.image} />
+
+      {article && (
+        <script type="application/ld+json">
+          {JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'BlogPosting',
+            headline: seo.title,
+            description: seo.description,
+            datePublished,
+            mainEntityOfPage: seo.url,
+            image: seo.image,
+            author: { '@type': 'Person', name: 'Kartikey Bhardwaj', url: siteUrl },
+          })}
+        </script>
+      )}
 
       {pathname.startsWith('/404') && <meta name="robots" content="noindex" />}
 
@@ -84,9 +96,19 @@ const Head = ({ title, description, image }) => {
           url: siteUrl,
           image: `${siteUrl}${defaultImage}`,
           jobTitle: 'Software Development Engineer (SDE-1)',
-          worksFor: { '@type': 'Organization', name: 'Amazon', url: 'https://www.amazon.com' },
+          worksFor: { '@type': 'Organization', name: 'Amazon' },
           address: { '@type': 'PostalAddress', addressLocality: 'Bangalore', addressCountry: 'IN' },
-          knowsAbout: ['Python', 'FastAPI', 'Java', 'Spring Boot', 'Node.js', 'AWS', 'Microservices', 'LLM applications', 'RAG'],
+          knowsAbout: [
+            'Python',
+            'FastAPI',
+            'Java',
+            'Spring Boot',
+            'Node.js',
+            'AWS',
+            'Microservices',
+            'LLM applications',
+            'RAG',
+          ],
           description: defaultDescription,
           sameAs: [
             'https://www.linkedin.com/in/kartikey-b-7b946218a/',
@@ -96,7 +118,7 @@ const Head = ({ title, description, image }) => {
         })}
       </script>
 
-      <meta name="google-site-verification" content="DCl7VAf9tcz6eD9gb67NfkNnJ1PKRNcg8qQiwpbx9Lk" />
+      <meta name="google-site-verification" content="_eg8EwOAQUUxmFZ5z3B2CpC-29gcHTiv-L0eziIa3OI" />
     </Helmet>
   );
 };
@@ -107,10 +129,14 @@ Head.propTypes = {
   title: PropTypes.string,
   description: PropTypes.string,
   image: PropTypes.string,
+  article: PropTypes.bool,
+  datePublished: PropTypes.string,
 };
 
 Head.defaultProps = {
   title: null,
   description: null,
   image: null,
+  article: false,
+  datePublished: undefined,
 };

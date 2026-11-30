@@ -50,7 +50,7 @@ const TagTemplate = ({ pageContext, data, location }) => {
   const { edges } = data.allMarkdownRemark;
 
   return (
-    <Layout location={location}>
+    <Layout location={location} title={`Tagged: #${tag}`}>
       <Helmet title={`Tagged: #${tag}`} />
 
       <StyledTagsContainer>

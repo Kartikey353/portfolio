@@ -10,7 +10,7 @@ const StyledContent = styled.div`
   min-height: 100vh;
 `;
 
-const Layout = ({ children, location }) => {
+const Layout = ({ children, location, title, description, article, datePublished }) => {
   const isHome = location.pathname === '/';
   const [isLoading, setIsLoading] = useState(isHome);
 
@@ -48,7 +48,12 @@ const Layout = ({ children, location }) => {
 
   return (
     <>
-      <Head title={isHome ? 'Kartikey Bhardwaj | Software Development Engineer (Backend, AI & Forward Deployed)' : undefined} />
+      <Head
+        title={isHome ? 'Kartikey Bhardwaj | Backend & AI Software Engineer (SDE)' : title}
+        description={description}
+        article={article}
+        datePublished={datePublished}
+      />
 
       <div id="root">
         <ThemeProvider theme={theme}>
@@ -73,8 +78,8 @@ const Layout = ({ children, location }) => {
                 }}>
                 <h1>Kartikey Bhardwaj – Software Development Engineer (SDE-1)</h1>
                 <p>
-                  Kartikey Bhardwaj is a backend-focused Software Development Engineer at Amazon with
-                  3+ years of experience building scalable systems and customer-facing AI/LLM
+                  Kartikey Bhardwaj is a backend-focused Software Development Engineer at Amazon
+                  with 3+ years of experience building scalable systems and customer-facing AI/LLM
                   solutions with Python, FastAPI, Java, Spring Boot, Node.js and AWS. Based in
                   Bangalore, India, and open to SDE-2 and Forward Deployed Engineer roles.
                 </p>
@@ -101,6 +106,17 @@ const Layout = ({ children, location }) => {
 Layout.propTypes = {
   children: PropTypes.node.isRequired,
   location: PropTypes.object.isRequired,
+  title: PropTypes.string,
+  description: PropTypes.string,
+  article: PropTypes.bool,
+  datePublished: PropTypes.string,
+};
+
+Layout.defaultProps = {
+  title: undefined,
+  description: undefined,
+  article: false,
+  datePublished: undefined,
 };
 
 export default Layout;

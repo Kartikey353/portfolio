@@ -4,7 +4,6 @@ title: 'Software Development Engineer'
 company: 'Amazon'
 location: 'India'
 range: 'June 2025 – Present'
-url: 'https://www.amazon.com/'
 ---
 - Contributed to backend service migration efforts within the Digital Acceleration Publishing team, moving systems from legacy codebases to native AWS infrastructure to improve scalability, performance, and maintainability.
 - Worked on a policy engine that decides subscription renewals and applies dynamic policy updates, so price changes apply to new subscriptions in EU marketplaces in line with new regulatory norms.

@@ -37,7 +37,7 @@ const TagsPage = ({
   },
   location,
 }) => (
-  <Layout location={location}>
+  <Layout location={location} title="Blog tags">
     <Helmet title="Tags" />
 
     <StyledTagsContainer>

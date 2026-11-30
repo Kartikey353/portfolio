@@ -179,9 +179,9 @@ const About = () => {
 
             <p>
               I currently work as a Software Development Engineer at{' '}
-              <a href="https://www.amazon.com/">Amazon</a>, migrating backend services to native
+              Amazon, migrating backend services to native
               AWS infrastructure. Previously, I built microservices at{' '}
-              <a href="https://apnavaidya.ai/en/">Apna Vaidya</a>, a healthcare tech startup, and
+              Apna Vaidya, a healthcare tech startup, and
               core platforms at House of Web3. I design RESTful APIs and microservice and
               event-driven architectures using Python, FastAPI, Java, Spring Boot, and Node.js,
               deployed on AWS, GCP, Docker, and CI/CD, and I also build AI/LLM applications with
